@@ -1,0 +1,29 @@
+{
+  "name": "sipal-solslay",
+  "version": "1.0.0",
+  "description": "SIPAL SolSlay Airdrop Bot - Auto Faucet & Quest Claimer",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "sipal",
+    "solslay",
+    "airdrop",
+    "solana",
+    "automation",
+    "bot"
+  ],
+  "author": "Sipal Airdrop",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.95.0",
+    "axios": "^1.7.0",
+    "bs58": "^5.0.0",
+    "chalk": "^4.1.2",
+    "cli-table3": "^0.6.5",
+    "https-proxy-agent": "^7.0.5",
+    "socks-proxy-agent": "^8.0.4",
+    "tweetnacl": "^1.0.3"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "baseUrl": "https://solslay.com",
+  "endpoints": {
+    "auth": "/api/auth/player-token",
+    "user": "/api/user",
+    "faucet": {
+      "claim": "/api/faucet/claim",
+      "status": "/api/faucet/claim"
+    },
+    "quests": {
+      "start": "/api/quests/start",
+      "claim": "/api/quests/claim"
+    }
+  },
+  "questIds": [
+    "jointelegram",
+    "followxupdate",
+    "telegram-post-daily-1",
+    "twitter-post-daily-1",
+    "twitter-post-daily-2",
+    "twitter-post-daily-3"
+  ],
+  "timing": {
+    "faucetCooldown": 3600000,
+    "questWaitTime": 10000,
+    "loopInterval": 60000,
+    "requestDelay": {
+      "min": 2000,
+      "max": 5000
+    },
+    "microPause": {
+      "min": 500,
+      "max": 1500
+    }
+  },
+  "behavior": {
+    "maxActionsPerSession": 20,
+    "sessionCooldown": 300000,
+    "delayVariation": 0.3
+  },
+  "retry": {
+    "maxRetries": 5,
+    "baseDelay": 1000,
+    "maxDelay": 30000
+  },
+  "dummyPages": [
+    "/",
+    "/faucet",
+    "/quests",
+    "/referral"
+  ]
+}

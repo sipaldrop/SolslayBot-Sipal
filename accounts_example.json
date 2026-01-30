@@ -1,0 +1,12 @@
+[
+  {
+    "name": "Account1",
+    "privateKey": "YOUR_PRIVATE_KEY_BASE58_HERE",
+    "proxy": ""
+  },
+  {
+    "name": "Account2",
+    "privateKey": "ANOTHER_PRIVATE_KEY_HERE",
+    "proxy": "http://user:pass@proxy.example.com:8080"
+  }
+]

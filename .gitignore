@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Account data (SENSITIVE - DO NOT COMMIT)
+accounts.json
+tokens.json
+device_fingerprints.json
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# HAR files (development - SENSITIVE)
+*.har
+
+# Temporary files
+accounts_tmp.json
+temp_*.json
+
+# Setup scripts
+setup_github.bat
